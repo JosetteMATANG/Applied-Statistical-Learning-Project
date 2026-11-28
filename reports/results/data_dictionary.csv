@@ -1,129 +1,129 @@
 variable,group,type,dtype,n_unique,missing_pct,min,max,mean,examples,description
-Id,Id,identifier,int64,59381,0.0,2.0,79146.0,39507.2115,"2, 5, 6, 7, 8",Unique identifier of the application
-Product_Info_1,Product_Info,categorical,int64,2,0.0,1.0,2.0,1.0264,"1, 2",Product applied for
-Product_Info_2,Product_Info,categorical,object,19,0.0,,,,"D3, A1, E1, D4, D2",Product applied for
-Product_Info_3,Product_Info,categorical,int64,34,0.0,1.0,38.0,24.4157,"10, 26, 21, 31, 29",Product applied for
-Product_Info_4,Product_Info,continuous,float64,1491,0.0,0.0,1.0,0.329,"0.076923077, 0.487179487, 0.230769231, 0.166193846, 0.128205128",Product applied for
-Product_Info_5,Product_Info,categorical,int64,2,0.0,2.0,3.0,2.007,"2, 3",Product applied for
-Product_Info_6,Product_Info,categorical,int64,2,0.0,1.0,3.0,2.6736,"1, 3",Product applied for
-Product_Info_7,Product_Info,categorical,int64,3,0.0,1.0,3.0,1.0436,"1, 3, 2",Product applied for
-Ins_Age,Ins_Age,continuous,float64,65,0.0,0.0,1.0,0.4056,"0.641791045, 0.059701493, 0.029850746, 0.164179104, 0.417910448",Normalised age of the applicant
-Ht,Ht,continuous,float64,39,0.0,0.0,1.0,0.7073,"0.581818182, 0.6, 0.745454545, 0.672727273, 0.654545455",Normalised height of the applicant
-Wt,Wt,continuous,float64,300,0.0,0.0,1.0,0.2926,"0.148535565, 0.131799163, 0.288702929, 0.205020921, 0.234309623",Normalised weight of the applicant
-BMI,BMI,continuous,float64,3256,0.0,0.0,1.0,0.4695,"0.323007976, 0.272287744, 0.428780429, 0.352437744, 0.424045645",Normalised Body Mass Index
-Employment_Info_1,Employment_Info,continuous,float64,1936,0.03,0.0,1.0,0.0776,"0.028, 0.0, 0.03, 0.042, 0.027",Employment history
-Employment_Info_2,Employment_Info,categorical,int64,36,0.0,1.0,38.0,8.6418,"12, 1, 9, 15, 3",Employment history
-Employment_Info_3,Employment_Info,categorical,int64,2,0.0,1.0,3.0,1.3009,"1, 3",Employment history
-Employment_Info_4,Employment_Info,continuous,float64,871,11.42,0.0,1.0,0.0063,"0.0, 0.01, 0.072, 0.001, 0.025",Employment history
-Employment_Info_5,Employment_Info,categorical,int64,2,0.0,2.0,3.0,2.143,"3, 2",Employment history
-Employment_Info_6,Employment_Info,continuous,float64,992,18.28,0.0,1.0,0.3615,"0.0018, 0.03, 0.2, 0.05, 1.0",Employment history
-InsuredInfo_1,InsuredInfo,categorical,int64,3,0.0,1.0,3.0,1.2093,"1, 2, 3",Information about the applicant
-InsuredInfo_2,InsuredInfo,categorical,int64,2,0.0,2.0,3.0,2.0074,"2, 3",Information about the applicant
-InsuredInfo_3,InsuredInfo,categorical,int64,11,0.0,1.0,11.0,5.8358,"6, 8, 3, 4, 2",Information about the applicant
-InsuredInfo_4,InsuredInfo,categorical,int64,2,0.0,2.0,3.0,2.8837,"3, 2",Information about the applicant
-InsuredInfo_5,InsuredInfo,categorical,int64,2,0.0,1.0,3.0,1.0272,"1, 3",Information about the applicant
-InsuredInfo_6,InsuredInfo,categorical,int64,2,0.0,1.0,2.0,1.4092,"2, 1",Information about the applicant
-InsuredInfo_7,InsuredInfo,categorical,int64,2,0.0,1.0,3.0,1.0385,"1, 3",Information about the applicant
-Insurance_History_1,Insurance_History,categorical,int64,2,0.0,1.0,2.0,1.7276,"1, 2",Insurance history
-Insurance_History_2,Insurance_History,categorical,int64,3,0.0,1.0,3.0,1.0558,"1, 3, 2",Insurance history
-Insurance_History_3,Insurance_History,categorical,int64,3,0.0,1.0,3.0,2.147,"3, 1, 2",Insurance history
-Insurance_History_4,Insurance_History,categorical,int64,3,0.0,1.0,3.0,1.9587,"1, 3, 2",Insurance history
-Insurance_History_5,Insurance_History,continuous,float64,2265,42.77,0.0,1.0,0.0017,"0.000666667, 0.000133333, 0.005, 0.001666667, 0.007613333",Insurance history
-Insurance_History_7,Insurance_History,categorical,int64,3,0.0,1.0,3.0,1.902,"1, 3, 2",Insurance history
-Insurance_History_8,Insurance_History,categorical,int64,3,0.0,1.0,3.0,2.0485,"1, 3, 2",Insurance history
-Insurance_History_9,Insurance_History,categorical,int64,3,0.0,1.0,3.0,2.4194,"2, 3, 1",Insurance history
-Family_Hist_1,Family_Hist,categorical,int64,3,0.0,1.0,3.0,2.6862,"2, 3, 1",Family history
-Family_Hist_2,Family_Hist,continuous,float64,68,48.26,0.0,1.0,0.4746,"0.188405797, 0.304347826, 0.420289855, 0.463768116, 0.594202899",Family history
-Family_Hist_3,Family_Hist,continuous,float64,90,57.66,0.0,1.0,0.4977,"0.598039216, 0.294117647, 0.490196078, 0.529411765, 0.470588235",Family history
-Family_Hist_4,Family_Hist,continuous,float64,68,32.31,0.0,0.943661972,0.4449,"0.084507042, 0.225352113, 0.352112676, 0.408450704, 0.507042254",Family history
-Family_Hist_5,Family_Hist,continuous,float64,90,70.41,0.0,1.0,0.4846,"0.526785714, 0.633928571, 0.553571429, 0.482142857, 0.535714286",Family history
-Medical_History_1,Medical_History,discrete,float64,171,14.97,0.0,240.0,7.9622,"4.0, 5.0, 10.0, 0.0, 6.0",Medical history
-Medical_History_2,Medical_History,categorical,int64,579,0.0,1.0,648.0,253.9871,"112, 412, 3, 350, 162",Medical history
-Medical_History_3,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.1022,"2, 3, 1",Medical history
-Medical_History_4,Medical_History,categorical,int64,2,0.0,1.0,2.0,1.6549,"1, 2",Medical history
-Medical_History_5,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.0074,"1, 2, 3",Medical history
-Medical_History_6,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.8899,"3, 1, 2",Medical history
-Medical_History_7,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.0123,"2, 1, 3",Medical history
-Medical_History_8,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.0441,"2, 3, 1",Medical history
-Medical_History_9,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.7699,"1, 2, 3",Medical history
-Medical_History_10,Medical_History,discrete,float64,103,99.06,0.0,240.0,141.1185,"240.0, 8.0, 115.0, 1.0, 183.0",Medical history
-Medical_History_11,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.9938,"3, 1, 2",Medical history
-Medical_History_12,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.0566,"2, 3, 1",Medical history
-Medical_History_13,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.7681,"3, 1, 2",Medical history
-Medical_History_14,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.9685,"3, 2, 1",Medical history
-Medical_History_15,Medical_History,discrete,float64,241,75.1,0.0,240.0,123.761,"240.0, 0.0, 8.0, 1.0, 38.0",Medical history
-Medical_History_16,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.3275,"3, 1, 2",Medical history
-Medical_History_17,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.978,"3, 2, 1",Medical history
-Medical_History_18,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.0535,"1, 2, 3",Medical history
-Medical_History_19,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.0345,"1, 2, 3",Medical history
-Medical_History_20,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.9851,"2, 1, 3",Medical history
-Medical_History_21,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.109,"1, 2, 3",Medical history
-Medical_History_22,Medical_History,categorical,int64,2,0.0,1.0,2.0,1.9816,"2, 1",Medical history
-Medical_History_23,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.5281,"3, 1, 2",Medical history
-Medical_History_24,Medical_History,discrete,float64,227,93.6,0.0,240.0,50.6356,"15.0, 112.0, 27.0, 173.0, 1.0",Medical history
-Medical_History_25,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.195,"1, 2, 3",Medical history
-Medical_History_26,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.809,"3, 2, 1",Medical history
-Medical_History_27,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.9802,"3, 1, 2",Medical history
-Medical_History_28,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.0672,"1, 2, 3",Medical history
-Medical_History_29,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.5427,"3, 1, 2",Medical history
-Medical_History_30,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.0408,"2, 3, 1",Medical history
-Medical_History_31,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.9853,"3, 1, 2",Medical history
-Medical_History_32,Medical_History,discrete,float64,95,98.14,0.0,240.0,11.9657,"0.0, 37.0, 5.0, 2.0, 1.0",Medical history
-Medical_History_33,Medical_History,categorical,int64,2,0.0,1.0,3.0,2.8046,"1, 3",Medical history
-Medical_History_34,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.6891,"3, 1, 2",Medical history
-Medical_History_35,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.0021,"1, 3, 2",Medical history
-Medical_History_36,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.1795,"2, 3, 1",Medical history
-Medical_History_37,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.9384,"2, 1, 3",Medical history
-Medical_History_38,Medical_History,categorical,int64,2,0.0,1.0,2.0,1.0049,"1, 2",Medical history
-Medical_History_39,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.8307,"3, 1, 2",Medical history
-Medical_History_40,Medical_History,categorical,int64,3,0.0,1.0,3.0,2.9676,"3, 1, 2",Medical history
-Medical_History_41,Medical_History,categorical,int64,3,0.0,1.0,3.0,1.6411,"3, 1, 2",Medical history
-Medical_Keyword_1,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.042,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_2,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0089,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_3,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0493,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_4,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0146,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_5,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0086,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_6,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0126,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_7,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0139,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_8,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0104,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_9,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0067,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_10,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0365,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_11,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.058,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_12,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.01,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_13,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.006,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_14,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0078,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_15,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.1905,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_16,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0127,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_17,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0092,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_18,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0075,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_19,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0093,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_20,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0081,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_21,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0146,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_22,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0372,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_23,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0978,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_24,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0189,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_25,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0895,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_26,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0134,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_27,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0119,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_28,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0149,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_29,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0118,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_30,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.025,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_31,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0109,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_32,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0212,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_33,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0228,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_34,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0206,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_35,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0069,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_36,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0104,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_37,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0666,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_38,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0068,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_39,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0137,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_40,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.057,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_41,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0101,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_42,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0455,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_43,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0107,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_44,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0075,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_45,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0137,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_46,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0085,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_47,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0199,"0, 1",Presence of a medical keyword (0/1)
-Medical_Keyword_48,Medical_Keyword,binary,int64,2,0.0,0.0,1.0,0.0545,"0, 1",Presence of a medical keyword (0/1)
-Response,Response,target (ordinal),int64,8,0.0,1.0,8.0,5.6368,"8, 4, 1, 6, 2","Target: ordinal level 1 to 8 (8 most likely the most favourable, see 01_eda)"
+Id,Id,identifiant,int64,59381,0.0,2.0,79146.0,39507.2115,"2, 5, 6, 7, 8",Identifiant unique de la demande
+Product_Info_1,Product_Info,catégorielle,int64,2,0.0,1.0,2.0,1.0264,"1, 2",Produit demandé
+Product_Info_2,Product_Info,catégorielle,object,19,0.0,,,,"D3, A1, E1, D4, D2",Produit demandé
+Product_Info_3,Product_Info,catégorielle,int64,34,0.0,1.0,38.0,24.4157,"10, 26, 21, 31, 29",Produit demandé
+Product_Info_4,Product_Info,continue,float64,1491,0.0,0.0,1.0,0.329,"0.076923077, 0.487179487, 0.230769231, 0.166193846, 0.128205128",Produit demandé
+Product_Info_5,Product_Info,catégorielle,int64,2,0.0,2.0,3.0,2.007,"2, 3",Produit demandé
+Product_Info_6,Product_Info,catégorielle,int64,2,0.0,1.0,3.0,2.6736,"1, 3",Produit demandé
+Product_Info_7,Product_Info,catégorielle,int64,3,0.0,1.0,3.0,1.0436,"1, 3, 2",Produit demandé
+Ins_Age,Ins_Age,continue,float64,65,0.0,0.0,1.0,0.4056,"0.641791045, 0.059701493, 0.029850746, 0.164179104, 0.417910448",Âge normalisé du demandeur
+Ht,Ht,continue,float64,39,0.0,0.0,1.0,0.7073,"0.581818182, 0.6, 0.745454545, 0.672727273, 0.654545455",Taille normalisée du demandeur
+Wt,Wt,continue,float64,300,0.0,0.0,1.0,0.2926,"0.148535565, 0.131799163, 0.288702929, 0.205020921, 0.234309623",Poids normalisé du demandeur
+BMI,BMI,continue,float64,3256,0.0,0.0,1.0,0.4695,"0.323007976, 0.272287744, 0.428780429, 0.352437744, 0.424045645",Indice de masse corporelle normalisé
+Employment_Info_1,Employment_Info,continue,float64,1936,0.03,0.0,1.0,0.0776,"0.028, 0.0, 0.03, 0.042, 0.027",Historique professionnel
+Employment_Info_2,Employment_Info,catégorielle,int64,36,0.0,1.0,38.0,8.6418,"12, 1, 9, 15, 3",Historique professionnel
+Employment_Info_3,Employment_Info,catégorielle,int64,2,0.0,1.0,3.0,1.3009,"1, 3",Historique professionnel
+Employment_Info_4,Employment_Info,continue,float64,871,11.42,0.0,1.0,0.0063,"0.0, 0.01, 0.072, 0.001, 0.025",Historique professionnel
+Employment_Info_5,Employment_Info,catégorielle,int64,2,0.0,2.0,3.0,2.143,"3, 2",Historique professionnel
+Employment_Info_6,Employment_Info,continue,float64,992,18.28,0.0,1.0,0.3615,"0.0018, 0.03, 0.2, 0.05, 1.0",Historique professionnel
+InsuredInfo_1,InsuredInfo,catégorielle,int64,3,0.0,1.0,3.0,1.2093,"1, 2, 3",Informations sur le demandeur
+InsuredInfo_2,InsuredInfo,catégorielle,int64,2,0.0,2.0,3.0,2.0074,"2, 3",Informations sur le demandeur
+InsuredInfo_3,InsuredInfo,catégorielle,int64,11,0.0,1.0,11.0,5.8358,"6, 8, 3, 4, 2",Informations sur le demandeur
+InsuredInfo_4,InsuredInfo,catégorielle,int64,2,0.0,2.0,3.0,2.8837,"3, 2",Informations sur le demandeur
+InsuredInfo_5,InsuredInfo,catégorielle,int64,2,0.0,1.0,3.0,1.0272,"1, 3",Informations sur le demandeur
+InsuredInfo_6,InsuredInfo,catégorielle,int64,2,0.0,1.0,2.0,1.4092,"2, 1",Informations sur le demandeur
+InsuredInfo_7,InsuredInfo,catégorielle,int64,2,0.0,1.0,3.0,1.0385,"1, 3",Informations sur le demandeur
+Insurance_History_1,Insurance_History,catégorielle,int64,2,0.0,1.0,2.0,1.7276,"1, 2",Historique d'assurance
+Insurance_History_2,Insurance_History,catégorielle,int64,3,0.0,1.0,3.0,1.0558,"1, 3, 2",Historique d'assurance
+Insurance_History_3,Insurance_History,catégorielle,int64,3,0.0,1.0,3.0,2.147,"3, 1, 2",Historique d'assurance
+Insurance_History_4,Insurance_History,catégorielle,int64,3,0.0,1.0,3.0,1.9587,"1, 3, 2",Historique d'assurance
+Insurance_History_5,Insurance_History,continue,float64,2265,42.77,0.0,1.0,0.0017,"0.000666667, 0.000133333, 0.005, 0.001666667, 0.007613333",Historique d'assurance
+Insurance_History_7,Insurance_History,catégorielle,int64,3,0.0,1.0,3.0,1.902,"1, 3, 2",Historique d'assurance
+Insurance_History_8,Insurance_History,catégorielle,int64,3,0.0,1.0,3.0,2.0485,"1, 3, 2",Historique d'assurance
+Insurance_History_9,Insurance_History,catégorielle,int64,3,0.0,1.0,3.0,2.4194,"2, 3, 1",Historique d'assurance
+Family_Hist_1,Family_Hist,catégorielle,int64,3,0.0,1.0,3.0,2.6862,"2, 3, 1",Antécédents familiaux
+Family_Hist_2,Family_Hist,continue,float64,68,48.26,0.0,1.0,0.4746,"0.188405797, 0.304347826, 0.420289855, 0.463768116, 0.594202899",Antécédents familiaux
+Family_Hist_3,Family_Hist,continue,float64,90,57.66,0.0,1.0,0.4977,"0.598039216, 0.294117647, 0.490196078, 0.529411765, 0.470588235",Antécédents familiaux
+Family_Hist_4,Family_Hist,continue,float64,68,32.31,0.0,0.943661972,0.4449,"0.084507042, 0.225352113, 0.352112676, 0.408450704, 0.507042254",Antécédents familiaux
+Family_Hist_5,Family_Hist,continue,float64,90,70.41,0.0,1.0,0.4846,"0.526785714, 0.633928571, 0.553571429, 0.482142857, 0.535714286",Antécédents familiaux
+Medical_History_1,Medical_History,discrète,float64,171,14.97,0.0,240.0,7.9622,"4.0, 5.0, 10.0, 0.0, 6.0",Antécédents médicaux
+Medical_History_2,Medical_History,catégorielle,int64,579,0.0,1.0,648.0,253.9871,"112, 412, 3, 350, 162",Antécédents médicaux
+Medical_History_3,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.1022,"2, 3, 1",Antécédents médicaux
+Medical_History_4,Medical_History,catégorielle,int64,2,0.0,1.0,2.0,1.6549,"1, 2",Antécédents médicaux
+Medical_History_5,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.0074,"1, 2, 3",Antécédents médicaux
+Medical_History_6,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.8899,"3, 1, 2",Antécédents médicaux
+Medical_History_7,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.0123,"2, 1, 3",Antécédents médicaux
+Medical_History_8,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.0441,"2, 3, 1",Antécédents médicaux
+Medical_History_9,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.7699,"1, 2, 3",Antécédents médicaux
+Medical_History_10,Medical_History,discrète,float64,103,99.06,0.0,240.0,141.1185,"240.0, 8.0, 115.0, 1.0, 183.0",Antécédents médicaux
+Medical_History_11,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.9938,"3, 1, 2",Antécédents médicaux
+Medical_History_12,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.0566,"2, 3, 1",Antécédents médicaux
+Medical_History_13,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.7681,"3, 1, 2",Antécédents médicaux
+Medical_History_14,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.9685,"3, 2, 1",Antécédents médicaux
+Medical_History_15,Medical_History,discrète,float64,241,75.1,0.0,240.0,123.761,"240.0, 0.0, 8.0, 1.0, 38.0",Antécédents médicaux
+Medical_History_16,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.3275,"3, 1, 2",Antécédents médicaux
+Medical_History_17,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.978,"3, 2, 1",Antécédents médicaux
+Medical_History_18,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.0535,"1, 2, 3",Antécédents médicaux
+Medical_History_19,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.0345,"1, 2, 3",Antécédents médicaux
+Medical_History_20,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.9851,"2, 1, 3",Antécédents médicaux
+Medical_History_21,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.109,"1, 2, 3",Antécédents médicaux
+Medical_History_22,Medical_History,catégorielle,int64,2,0.0,1.0,2.0,1.9816,"2, 1",Antécédents médicaux
+Medical_History_23,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.5281,"3, 1, 2",Antécédents médicaux
+Medical_History_24,Medical_History,discrète,float64,227,93.6,0.0,240.0,50.6356,"15.0, 112.0, 27.0, 173.0, 1.0",Antécédents médicaux
+Medical_History_25,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.195,"1, 2, 3",Antécédents médicaux
+Medical_History_26,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.809,"3, 2, 1",Antécédents médicaux
+Medical_History_27,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.9802,"3, 1, 2",Antécédents médicaux
+Medical_History_28,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.0672,"1, 2, 3",Antécédents médicaux
+Medical_History_29,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.5427,"3, 1, 2",Antécédents médicaux
+Medical_History_30,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.0408,"2, 3, 1",Antécédents médicaux
+Medical_History_31,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.9853,"3, 1, 2",Antécédents médicaux
+Medical_History_32,Medical_History,discrète,float64,95,98.14,0.0,240.0,11.9657,"0.0, 37.0, 5.0, 2.0, 1.0",Antécédents médicaux
+Medical_History_33,Medical_History,catégorielle,int64,2,0.0,1.0,3.0,2.8046,"1, 3",Antécédents médicaux
+Medical_History_34,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.6891,"3, 1, 2",Antécédents médicaux
+Medical_History_35,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.0021,"1, 3, 2",Antécédents médicaux
+Medical_History_36,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.1795,"2, 3, 1",Antécédents médicaux
+Medical_History_37,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.9384,"2, 1, 3",Antécédents médicaux
+Medical_History_38,Medical_History,catégorielle,int64,2,0.0,1.0,2.0,1.0049,"1, 2",Antécédents médicaux
+Medical_History_39,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.8307,"3, 1, 2",Antécédents médicaux
+Medical_History_40,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,2.9676,"3, 1, 2",Antécédents médicaux
+Medical_History_41,Medical_History,catégorielle,int64,3,0.0,1.0,3.0,1.6411,"3, 1, 2",Antécédents médicaux
+Medical_Keyword_1,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.042,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_2,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0089,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_3,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0493,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_4,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0146,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_5,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0086,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_6,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0126,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_7,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0139,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_8,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0104,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_9,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0067,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_10,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0365,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_11,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.058,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_12,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.01,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_13,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.006,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_14,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0078,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_15,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.1905,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_16,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0127,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_17,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0092,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_18,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0075,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_19,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0093,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_20,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0081,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_21,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0146,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_22,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0372,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_23,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0978,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_24,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0189,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_25,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0895,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_26,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0134,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_27,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0119,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_28,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0149,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_29,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0118,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_30,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.025,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_31,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0109,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_32,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0212,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_33,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0228,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_34,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0206,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_35,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0069,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_36,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0104,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_37,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0666,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_38,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0068,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_39,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0137,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_40,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.057,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_41,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0101,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_42,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0455,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_43,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0107,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_44,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0075,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_45,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0137,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_46,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0085,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_47,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0199,"0, 1",Présence d'un mot-clé médical (0/1)
+Medical_Keyword_48,Medical_Keyword,binaire,int64,2,0.0,0.0,1.0,0.0545,"0, 1",Présence d'un mot-clé médical (0/1)
+Response,Response,cible (ordinale),int64,8,0.0,1.0,8.0,5.6368,"8, 4, 1, 6, 2","Cible : niveau ordinal de 1 à 8 (8 est probablement le plus favorable, voir 01_eda)"
