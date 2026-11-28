@@ -1,0 +1,16 @@
+# Clone du dépôt principal
+Applied-Statistical-Learning-Project/
+
+# Secrets
+.env
+API_token
+
+# Données (trop volumineuses)
+data/
+
+# Divers
+.vscode/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
