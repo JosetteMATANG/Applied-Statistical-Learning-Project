@@ -14,3 +14,16 @@ data/
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+
+# Fichiers de données, où qu'ils soient dans le projet
+*.csv
+*.joblib
+*.pkl
+*.parquet
+*.xlsx
+
+# Modèles et résultats enregistrés (ex. cache du K-means)
+models/
+
+# Notebook de structure du projet (document personnel)
+**/*[Pp]roject_[Ss]tructure*.ipynb
