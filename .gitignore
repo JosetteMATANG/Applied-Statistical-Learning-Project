@@ -23,7 +23,7 @@ __pycache__/
 *.xlsx
 
 # Modèles et résultats enregistrés (ex. cache du K-means)
-models/
-
+#models/
+ 
 # Notebook de structure du projet (document personnel)
 **/*[Pp]roject_[Ss]tructure*.ipynb

@@ -9,7 +9,8 @@ puis appliqués tels quels à la validation, au test et aux nouvelles demandes :
                            les variables à plus de 80 % de NaN et les variables écartées par l'EDA).
 2. ``ClusterImputer``    : impute les NaN à partir des clusters d'un K-means.
 3. ``KeywordCounter``    : ajoute le nombre de mots-clés médicaux par demande.
-4. ``OneHotCategoricals``: encode les variables catégorielles en one-hot.
+4. ``OneHotCategoricals``: regroupe les modalités rares puis encode les variables
+                           catégorielles en one-hot.
 
 Exemple ::
 
@@ -50,6 +51,10 @@ EDA_VARS_TO_DROP = ("Family_Hist_2", "Family_Hist_4", "Medical_History_10", "Wt"
 
 # Nom de la variable créée : nombre de mots-clés médicaux présents dans la demande
 N_KEYWORDS_COL = "nb_mots_cles_medicaux"
+
+# Modalités rares : moins de 0,5 % des demandes de l'apprentissage, regroupées sous ce nom
+MIN_FREQUENCY = 0.005
+RARE_LABEL = "autre"
 
 
 def variable_type(col: str) -> str:
@@ -204,25 +209,58 @@ class KeywordCounter(BaseEstimator, TransformerMixin):
 # 4. ENCODAGE ONE-HOT DES VARIABLES CATÉGORIELLES
 # =============================================================================
 class OneHotCategoricals(BaseEstimator, TransformerMixin):
-    """Encode les variables catégorielles en one-hot ; les autres colonnes restent inchangées.
+    """Regroupe les modalités rares puis encode les variables catégorielles en one-hot.
 
-    Les colonnes non catégorielles sont placées en premier (ordre d'origine), puis les
-    indicatrices one-hot. Une modalité jamais vue à l'apprentissage donne des zéros
-    (``handle_unknown="ignore"``) au lieu d'une erreur.
+    - Les modalités vues dans moins de ``min_frequency`` des demandes de l'apprentissage sont
+      regroupées dans la modalité ``"autre"`` ; si ce groupe est lui-même rare, elles rejoignent
+      la modalité la plus fréquente. Une modalité inconnue (nouvelle demande) suit la même règle.
+    - Une variable à deux modalités (après regroupement) ne garde qu'une indicatrice
+      (``drop="if_binary"``) : la seconde serait exactement redondante.
+    - Les colonnes non catégorielles restent inchangées et sont placées en premier
+      (ordre d'origine), puis les indicatrices one-hot.
     """
+
+    def __init__(self, min_frequency: float = MIN_FREQUENCY):
+        self.min_frequency = min_frequency
+
+    # -------------------------------------------------------------------------
+    # Modalités sous forme de texte : un code numérique 2 ou 2.0 donne toujours "2"
+    # -------------------------------------------------------------------------
+    @staticmethod
+    def _as_labels(s: pd.Series) -> pd.Series:
+        if pd.api.types.is_numeric_dtype(s):
+            return s.round().astype("Int64").astype(str)
+        return s.astype(str)
+
+    def _group_rare(self, X: pd.DataFrame) -> pd.DataFrame:
+        return pd.DataFrame(
+            {v: self._as_labels(X[v]).map(self.groupings_[v][0]).fillna(self.groupings_[v][1])
+             for v in self.categorical_vars_},
+            index=X.index,
+        )
 
     def fit(self, X: pd.DataFrame, y=None):
         self.categorical_vars_ = [c for c in X.columns if variable_type(c) == "catégorielle"]
         self.other_vars_ = [c for c in X.columns if c not in self.categorical_vars_]
-        self.encoder_ = OneHotEncoder(handle_unknown="ignore", sparse_output=False)
-        self.encoder_.fit(X[self.categorical_vars_])
+
+        # Correspondance modalité -> groupe, et groupe attribué aux modalités inconnues
+        self.groupings_ = {}
+        for v in self.categorical_vars_:
+            freq = self._as_labels(X[v]).value_counts(normalize=True)
+            rare = freq[freq < self.min_frequency]
+            target = RARE_LABEL if rare.sum() >= self.min_frequency else freq.index[0]
+            self.groupings_[v] = ({m: (target if m in rare.index else m) for m in freq.index}, target)
+
+        # Après le regroupement, aucune modalité ne peut être inconnue de l'encodeur
+        self.encoder_ = OneHotEncoder(drop="if_binary", sparse_output=False)
+        self.encoder_.fit(self._group_rare(X))
         self.feature_names_out_ = np.array(
             [*self.other_vars_, *self.encoder_.get_feature_names_out(self.categorical_vars_)], dtype=object)
         return self
 
     def transform(self, X: pd.DataFrame) -> pd.DataFrame:
         check_is_fitted(self, "encoder_")
-        encoded = pd.DataFrame(self.encoder_.transform(X[self.categorical_vars_]),
+        encoded = pd.DataFrame(self.encoder_.transform(self._group_rare(X)),
                                columns=self.encoder_.get_feature_names_out(self.categorical_vars_),
                                index=X.index)
         return pd.concat([X[self.other_vars_], encoded], axis=1)
@@ -236,11 +274,12 @@ class OneHotCategoricals(BaseEstimator, TransformerMixin):
 # =============================================================================
 def build_preprocessing_pipeline(n_clusters: int = 10, random_state: int = 42,
                                  nan_threshold: float = 0.80,
-                                 vars_to_drop: tuple = EDA_VARS_TO_DROP) -> Pipeline:
+                                 vars_to_drop: tuple = EDA_VARS_TO_DROP,
+                                 min_frequency: float = MIN_FREQUENCY) -> Pipeline:
     """Construit la pipeline de prétraitement (non entraînée)."""
     return Pipeline([
         ("selection", ColumnSelector(nan_threshold=nan_threshold, vars_to_drop=vars_to_drop)),
         ("imputation", ClusterImputer(n_clusters=n_clusters, random_state=random_state)),
         ("mots_cles", KeywordCounter()),
-        ("encodage", OneHotCategoricals()),
+        ("encodage", OneHotCategoricals(min_frequency=min_frequency)),
     ])
